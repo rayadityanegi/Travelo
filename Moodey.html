@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Spinnaker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  body, html {
+    height: 100%;
+    font-family: "Spinnaker", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    }
+
+  /* {
+    #C2FFC7/
+    #9EDF9C/
+    #62825D/
+    #526E48/
+
+  } */
+  .container-nav{
+    position: fixed; 
+    top: 0;
+    display: grid;
+    width: 100%;
+    height: 70px;
+    align-items: center;
+    grid-template-areas: "nav-1 nav-2";
+    color: black;
+    padding: 1em;
+    background-color: #FFFCFB;
+    /* background-color: rgba(0, 0, 0, 0.2); */
+    /* background-color: #C2FFC7; */
+    
+  }
+
+  ul{
+    display: flex;
+    justify-content: flex-end;
+    padding: 5px;
+    gap: 15px;
+    list-style: none;
+  }
+
+  .main{
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/mountain-2.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #62825D;
+    color: black;
+    }
+
+    .main h1{
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .mood-sec{
+      width: 100%;
+      height: 90vh;
+      background-color: #FFFCFB;
+      display: grid;
+      grid-template-areas: "bx2 bx3 bx4"
+                           "bx5 bx6 bx7";
+                           gap: 2rem;
+                           padding: 1em;
+    }
+    .box{
+      background-size: cover;
+      border-radius: 2em;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .box button{
+      width: 8em;
+      height:3em;
+      background-color: black;
+      color: #FFFCFB;
+      border: none;
+      border-radius: 3em;
+      font-size: .9em;
+      font-weight: 500;
+      margin: 2em;
+    }
+
+    .bx1{
+      width: 100%;
+      height: 15vh;
+      padding: 15px;
+      grid-area: bx1;
+      display: flex;
+      background-color: #FFFCFB;
+      justify-content: center;
+      align-items: center;
+       font-size: 2.5rem;
+      font-weight: 700;
+      border: none;
+    }
+    
+    
+    .bx2{
+      background-image: url(../img/relxd.jpg);
+      grid-area: bx2;
+      border: 2px solid black;
+      background-position: center;      
+    }
+    .bx3{
+      background-image: url(../img/mountain-2.jpg);
+      grid-area: bx3;
+    }
+    .bx4{
+      background-image: url(../img/cultur.jpg);
+      grid-area: bx4;
+      background-position: center;      
+      color: #FFFCFB;
+    }
+    .bx5{
+      background-image: url(../img/romantic.jpg);
+      grid-area: bx5;
+      background-position: center;      
+    }
+    .bx6{
+      background-image: url(../img/soulfull.jpg);
+      grid-area: bx6;
+      background-position: center;
+      color: #FFFCFB;      
+
+    }
+    .bx7{
+      background-image: url(../img/playfull.jpg);
+      grid-area: bx7;
+      background-position: center;      
+
+    }
+
+</style>
+<body>
+  <nav class="container-nav">
+    <div class="nav-1">
+      <h1>Moodey-Travelo</h1>
+    </div>
+    <div class="nav-2">
+      <ul>
+        <li>Home</li>
+        <li>Moode</li>
+        <li>Contact-Us</li>
+        <li>Log-In</li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="main">
+    <div>
+      <h1>Experience Your Soule</h1>
+    </div>
+  </section>
+
+  <div class="bx1">Moode Section</div>
+  <section class="mood-sec" >
+    <div class="box bx2">
+      <h1>Relaxed</h1>
+      <p>"You crave peace, silence, and serenity."</p>
+      <button>Explore</button>
+    </div>
+    <div class="box bx3">
+      <h1>Adventurous</h1>
+      <p>"You want thrills, hikes, and heart-racing moments."</p>
+      <button>Explore</button>
+    </div>
+    <div class="box bx4">
+      <h1>Cultural</h1>
+      <p>"You seek history, art, and local stories."</p>
+      <button>Explore</button>
+    </div>
+    <div class="box bx5">
+      <h1>Romantic</h1>
+      <p>"You’re in love — or in love with the idea of love."</p>
+      <button>Explore</button>
+    </div>
+    <div class="box bx6">
+      <h1>Soulful</h1>
+      <p>"You need a spiritual reset or inner peace."</p>
+      <button>Explore</button>
+    </div>
+    <div class="box bx7">
+      <h1>Playful</h1>
+      <p>"You're all about fun, color, and good vibes."</p>
+      <button>Explore</button>
+    </div>
+  </section>
+
+  <footer class="bg-body-tertiary bg-dark text-white text-center container-fluid">
+  <!-- Grid container -->
+  <div class="container p-4 pb-0">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a
+      data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #3b5998;"
+        href="#!"
+        role="button"
+        ><i class="fa-brands fa-square-facebook"></i>
+      </a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #55acee;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #dd4b39;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #ac2bac;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #0082ca;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-linkedin-in"></i
+      ></a>
+      <!-- Github -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #333333;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-github"></i
+      ></a>
+    </section>
+    <!-- Section: Social media -->
+  </div>
+  <!-- Grid container -->
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2025 Copyright:
+    <p  style="color: white; display: inline;">Aditya-Negi</p>
+  </div>
+  <!-- Copyright -->
+</footer>
+</body>
+</html>
